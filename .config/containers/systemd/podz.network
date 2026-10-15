@@ -1,3 +1,4 @@
 [Network]
 Options=isolate=true
+IPv6=true
 NetworkName=podz
