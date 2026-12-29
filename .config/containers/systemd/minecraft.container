@@ -1,0 +1,18 @@
+[Unit]
+# https://docker-minecraft-server.readthedocs.io/en/latest/
+Description=Minecraft Java Edition
+After=network-online.target
+
+[Container]
+Image=ghcr.io/itzg/docker-minecraft-server:latest
+ContainerName=minecraft
+Volume=minecraft:/data:Z
+Environment=EULA=TRUE
+AutoUpdate=registry
+Network=podz.network
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=default.target
